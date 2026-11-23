@@ -1,5 +1,5 @@
 import NavBar from '../Components/HomePage/NavBar/NavBar.tsx';
-import PhotoContent from "../Components/PhotosPage/PhotoContainer/PhotoContent.tsx"
+import PhotoContent from "../Components/PhotosPage/PhotoContent/PhotoContent.tsx"
 
 function PhotosPage() {
     return (

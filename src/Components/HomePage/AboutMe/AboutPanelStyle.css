@@ -4,15 +4,67 @@
   letter-spacing: 0.08em;
   color: var(--text-color);
   margin-bottom: 3px;
+  justify-self: right;
 }  
 
 .about-body {
   overflow: auto;
   padding: 8px;
-  line-height: 1.25;
+  line-height: 1.4;
 }
 .about-body p {
-  margin-top: 5px;
-  margin-bottom: 10px;
+  margin-top: 0px;
+  margin-bottom: 5px;
+  white-space: pre-wrap;
+  tab-size: 4;
 }
 
+.about-nav {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--header-color);
+  max-height: 20px;
+  transform: translateY(15px);
+  border-top: 1px solid var(--text-color);
+}
+.about-nav button {
+  background-color: transparent;
+  border: 0;
+  color: var(--text-color);
+  cursor: pointer;
+  height: 20px;
+  min-width: 32px;
+  border-radius: 4px;
+
+  transition:
+    color 160ms ease,
+    background-color 160ms ease,
+    transform 160ms ease,
+    text-shadow 160ms ease;
+}
+
+.about-nav button:hover,
+.about-nav button:focus-visible {
+  color: var(--accent-color);
+  text-shadow: 0 0 6px var(--accent-color);
+}
+
+.leftNav {
+  justify-self: flex-start;
+}
+
+.leftNav:hover, 
+.leftNav:focus-visible {
+  transform: translateX(-3px);
+}
+
+.rightNav {
+  justify-self: flex-end;
+}
+
+.rightNav:hover,
+.rightNav:focus-visible {
+  transform: translateX(3px);
+}

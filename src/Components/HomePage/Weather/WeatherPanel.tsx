@@ -92,8 +92,8 @@ function WeatherPanel() {
 
     //shortens weatherData
     function formatData(data: any) {
-        const currentTemperature = data.current.temperature_2m.toFixed(1);
-        const apparentTemperature = data.current.apparent_temperature.toFixed(1);
+        const currentTemperature = data.current.temperature_2m.toFixed(0);
+        const apparentTemperature = data.current.apparent_temperature.toFixed(0);
 
         const humidity = data.current.relative_humidity_2m.toFixed(0);
         const windSpeed = data.current.wind_speed_10m.toFixed(0);

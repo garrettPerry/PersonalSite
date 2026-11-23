@@ -1,0 +1,25 @@
+.panel-carSelect {
+    display: flex;
+    width: 1000px;
+    gap:50px;
+
+}
+.panel-carSelect img {
+    display: block;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    margin-left:1%;
+}
+
+/* had to do this manually due to jaguar length*/
+.miataSelect {
+    width: 280px;
+}
+.jagSelect {
+    width: 300px;
+}
+.tCSelect {
+    width: 280px;
+}
+

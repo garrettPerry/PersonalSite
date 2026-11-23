@@ -1,0 +1,8 @@
+.GaragePhoto {
+    display: flex;
+    flex-direction: column;
+
+    grid-area: GaragePhotoSelect;
+    width: 400px;
+    height: 100%;
+}

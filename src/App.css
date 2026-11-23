@@ -55,16 +55,17 @@ body {
   display: grid;
   gap: 8px;
   width: min(80vw, 1000px);
-
+  
 
   grid-template-columns: repeat(4, 1fr);
   grid-template-rows: repeat(4, 1fr);
   grid-template-areas:
-    "garageCarSelect garageContent garageContent garageContent" 
-    "garageCarSelect garageContent garageContent garageContent" 
-    "garageCarSelect garageContent garageContent garageContent" 
-    "garageCarSelect garagePhoto garagePhoto garagePhoto";
-  justify-content: center;  
+    "GaragePhotoSelect garageContent garageContent garageContent" 
+    "GaragePhotoSelect garageContent garageContent garageContent" 
+    "GaragePhotoSelect garageContent garageContent garageContent" 
+    "GaragePhotoSelect CarSelect CarSelect CarSelect";
+  justify-content: center; 
+  justify-self: center; 
   
   align-content: center;
   margin-top: 20px;
@@ -78,12 +79,15 @@ body {
     background: var(--foreground-color);
     border: 1px solid rgba(48, 34, 17, 0.3);
     overflow: hidden;
-    box-shadow: 3px 7px 7px hsl(0deg 0% 0% / 0.3);
+    box-shadow: 3px 8px 8px hsl(0deg 0% 0% / 0.6);
+    border-right: 1px solid var(--text-color);
+    border-bottom: 1px solid var(--text-color);
+
 
   }
   .panel-header {
     background: var(--header-color);
-    border-bottom: 1px solid rgba(139, 100, 60, 0.25);
+    border-bottom: 1px solid var(--text-color);
     padding: 5px 10px;
     display: flex;
     align-items: center;
