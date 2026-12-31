@@ -1,4 +1,5 @@
 import './GaragePhotoStyle.css'
+import miata1 from '../../../Assets/Photos/miot1.jpg'
 
 
 
@@ -7,16 +8,16 @@ return (
     <div className='panel GaragePhoto'> 
         
         <div className="photo1">
-            <p> photo </p>
+            <img src={miata1}/>
         </div>
         <div className="photo2">
-            <p> photo </p>
+            <img src={miata1}/>
         </div>
         <div className="photo3">
-            <p> photo </p>
+            <img src={miata1}/>
         </div>
         <div className="photo4">
-            <p> photo </p>
+            <img src={miata1}/>
         </div>
 
     </div>

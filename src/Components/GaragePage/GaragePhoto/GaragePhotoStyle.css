@@ -3,6 +3,30 @@
     flex-direction: column;
 
     grid-area: GaragePhotoSelect;
-    width: 400px;
+    width: 150px;
     height: 100%;
+
+    align-content: center;
+    gap:10px;
+}
+
+.GaragePhoto > div {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    align-self: center;
+    justify-content: center;
+    overflow: hidden;
+    width: 90%;
+
+}
+
+.GaragePhoto img {
+    width: 90%;
+    height: 90%;
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
 }

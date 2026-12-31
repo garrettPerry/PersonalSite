@@ -11,10 +11,10 @@ function CarSelect() {
 return (
     <div className='panel panel-carSelect' style={{gridArea: "CarSelect"}}>
         <img
-            className='miataSelect'
-            src={miataThumbnail}
-            onMouseEnter={(event) => { event.currentTarget.src = miataHover }}
-            onMouseLeave={(event) => { event.currentTarget.src = miataThumbnail }}
+            className='tCSelect'
+            src={tCThumbnail}
+            onMouseEnter={(event) => { event.currentTarget.src = tCHover }}
+            onMouseLeave={(event) => { event.currentTarget.src = tCThumbnail }}
         />
         <img
             className='jagSelect'
@@ -23,14 +23,12 @@ return (
             onMouseLeave={(event) => { event.currentTarget.src = jagThumbnail }}
         />
         <img
-            className='tCSelect'
-            src={tCThumbnail}
-            onMouseEnter={(event) => { event.currentTarget.src = tCHover }}
-            onMouseLeave={(event) => { event.currentTarget.src = tCThumbnail }}
+            className='miataSelect'
+            src={miataThumbnail}
+            onMouseEnter={(event) => { event.currentTarget.src = miataHover }}
+            onMouseLeave={(event) => { event.currentTarget.src = miataThumbnail }}
         />
     </div>
-
-
     )
 }
 
